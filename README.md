@@ -8,7 +8,7 @@
 ```
 ---
 <div align="center">
-<h1> > <i>"Sem repositórios suficientes para adicionar. >:("</i> <</h1>
+<h1> > <i>"Sometimes, the essential is enough"</i> <</h1>
 </div>
 
 <br>
