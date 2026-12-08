@@ -10,7 +10,7 @@
 <div align="center">
 <h1> > <i>"Sometimes, the essential is enough"</i> <</h1>
 <!-- projeto-atual:inicio -->
-<h3>🚧 PROJETO ATUAL: [Claude Lockscreen]</h3>
+<h3>🚧 PROJETO ATUAL: [GHR claude lock screen]</h3>
 <!-- projeto-atual:fim -->
 </div>
 
